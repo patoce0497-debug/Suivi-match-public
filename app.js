@@ -1,5 +1,5 @@
 // Liste de base fixe (GitHub)
-const initialNames = ["1 Thomas","2 Lyam","3 Maxime","4 Jules","5 Aurélien","6 Jonas","7 Theo","10 Yanis","12 Louis","13 Zinedine","14 Giacomo","9 Tawfik","8 Robin","11 Djibril","15 Matteo"];
+const initialNames = ["1 Thomas","2 Lyam","3 Maxime","4 Jules","5 Aurélien","6 Jonas","7 Youssef","10 Yanis","12 Louis","13 Zinedine","14 Giacomo","9 Loris","8 Robin","11 Noah","15 Matteo"];
 // Tableau dynamique qui contiendra aussi les joueurs ajoutés sur le terrain
 let names = [...initialNames];
 
